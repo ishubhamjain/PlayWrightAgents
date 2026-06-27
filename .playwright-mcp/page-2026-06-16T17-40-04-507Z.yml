@@ -1,0 +1,35 @@
+- generic [ref=e446]:
+  - banner [ref=e447]:
+    - generic [ref=e448]:
+      - generic [ref=e449]: GREENKART
+      - generic [ref=e451]:
+        - searchbox "Search for Vegetables and Fruits" [ref=e452]
+        - button [ref=e453] [cursor=pointer]
+      - generic [ref=e454]:
+        - link "Get Shortlisted by Recruiters - Take QA Skill Assessments on TechSmartHire" [ref=e455] [cursor=pointer]:
+          - /url: https://techsmarthire.com/
+        - link "Top Deals" [ref=e456] [cursor=pointer]:
+          - /url: "#/offers"
+        - link "Flight Booking" [ref=e457] [cursor=pointer]:
+          - /url: https://rahulshettyacademy.com/dropdownsPractise/
+        - table [ref=e459]:
+          - rowgroup [ref=e460]:
+            - 'row "Items : 0" [ref=e461]':
+              - cell "Items" [ref=e462]
+              - cell ":" [ref=e463]
+              - cell "0" [ref=e464]:
+                - strong [ref=e465]: "0"
+            - 'row "Price : 0" [ref=e466]':
+              - cell "Price" [ref=e467]
+              - cell ":" [ref=e468]
+              - cell "0" [ref=e469]:
+                - strong [ref=e470]: "0"
+        - link "Cart" [ref=e471] [cursor=pointer]:
+          - /url: "#"
+          - img "Cart" [ref=e472]
+  - contentinfo [ref=e523]:
+    - paragraph [ref=e524]:
+      - text: © 2019
+      - strong [ref=e525]: GreenKart
+      - text: "- buy veg and fruits online"
+  - text: ₹ ₹
